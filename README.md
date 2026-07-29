@@ -9,3 +9,4 @@ I need to get some things straight before i beggin, so wait for me, will come wi
 So finally my time with learning Python has come. 
 I downloaded python, created .py in file path and today i will learn some new things. 
 Wish me luck.
+Today learned: Syntax, Output, Comment, Data types
