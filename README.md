@@ -10,3 +10,6 @@ So finally my time with learning Python has come.
 I downloaded python, created .py in file path and today i will learn some new things. 
 Wish me luck.
 Today learned: Syntax, Output, Comment, Data types
+
+3.8.2026
+Today learned: Numbers, Casting, Strings(Python strings, slicing)
