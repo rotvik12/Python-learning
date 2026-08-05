@@ -13,3 +13,6 @@ Today learned: Syntax, Output, Comment, Data types
 
 3.8.2026
 Today learned: Numbers, Casting, Strings(Python strings, slicing)
+
+5.8.2026
+Today learned: Strings(Modify, concatenate, format, escape, methods)
